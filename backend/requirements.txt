@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pandas
+numpy
+python-dotenv
+python-multipart
+google-genai
+openpyxl
+xlrd
+
+# Used only by the test scripts in tests/
+requests
